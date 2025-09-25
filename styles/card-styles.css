@@ -5,10 +5,12 @@
 .card-container {
     inline-size: fit-content;
     margin: 3.75rem auto 2.875rem;
-
+}
+.card-container {
     display: grid;
     gap: var(--space-400);
 }
+
 .card {
     border-radius: var(--space-100);
     padding: var(--space-400);
@@ -21,6 +23,7 @@
     flex-direction: column;
     gap: var(--space-400);
 }
+
 .card-header {
     width: 15.625rem; /* 250px */
 }
