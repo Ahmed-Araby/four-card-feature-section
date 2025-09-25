@@ -1,0 +1,47 @@
+.stack-30 > * + *{
+    margin-block-start: var(--space-30);
+}
+
+.card-container {
+    inline-size: fit-content;
+    margin: 3.75rem auto 0;
+}
+.card {
+    border-radius: var(--space-100) var(--space-100) 0 0;
+    padding: var(--space-400);
+    inline-size: fit-content;
+    height: 15.625rem; /* 250px */
+}
+.card {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-400);
+}
+.card-header {
+    width: 15.625rem; /* 250px */
+}
+.card-title {
+    color: var(--color-grey-500);
+}
+.card-description {
+    color: var(--color-grey-400);
+    letter-spacing: 0.006rem; /* ~ 0.09px */
+}
+.card-icon {
+    width: 4rem; /* 64px */
+    height: 4rem; /* 64px */
+    align-self: flex-end;
+}
+
+.supervisor-card {
+    border-top: var(--space-50) solid var(--color-cyan);
+}
+.team-builder-card {
+    border-top: var(--space-50) solid var(--color-red);
+}
+.karma-card {
+    border-top: var(--space-50) solid var(--color-orange);
+}
+.calculator-card {
+    border-top: var(--space-50) solid var(--color-blue);
+}
