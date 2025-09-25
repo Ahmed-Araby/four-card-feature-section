@@ -11,6 +11,7 @@
     padding: var(--space-400);
     inline-size: fit-content;
     height: 15.625rem; /* 250px */
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.25);
 }
 .card {
     display: flex;
