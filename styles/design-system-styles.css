@@ -8,6 +8,7 @@
     --color-orange: #FCAE4A;
 
     /* spacing */
+    --space-700: 3.5rem; /* 56px */
     --space-500: 2.5rem; /* 40px */
     --space-400: 2rem; /* 32px */
     --space-300: 1.5rem; /* 24px */
