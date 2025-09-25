@@ -7,7 +7,7 @@
     margin: 3.75rem auto 0;
 }
 .card {
-    border-radius: var(--space-100) var(--space-100) 0 0;
+    border-radius: var(--space-100);
     padding: var(--space-400);
     inline-size: fit-content;
     height: 15.625rem; /* 250px */
