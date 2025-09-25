@@ -4,7 +4,7 @@
 
 .card-container {
     inline-size: fit-content;
-    margin: 3.75rem auto 2.875rem;
+    margin: var(--space-750) auto var(--space-575);
 }
 .card-container {
     display: grid;
@@ -51,4 +51,26 @@
 }
 .calculator-card {
     border-top: var(--space-50) solid var(--color-blue);
+}
+
+/* 768px */
+@media (min-width: 48rem) {
+    .card-container {
+        margin: var(--space-925) auto var(--space-1000);
+    }
+    
+    .card-container {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .team-builder-card, .calculator-card {
+        grid-column-end: span 2;
+        justify-self: center;
+    }
+
+    .supervisor-card, .karma-card {
+        grid-row-start: 2;
+    }
+    
 }
