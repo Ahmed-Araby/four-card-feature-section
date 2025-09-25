@@ -16,17 +16,17 @@ This is a solution to the [Four card feature section challenge on Frontend Mento
 ## Overview
 
 ### The challenge
-present the cards with 3 different layouts based on the viewport width.
+present the cards using 3 different layouts based on the viewport width.
 
 ### Screenshot
 #### Mobile Viewport
-![Mobile Viewport]()
+![Mobile Viewport](https://github.com/Ahmed-Araby/four-card-feature-section/blob/main/documentation/images/mobile_375-viewport.png)
 
 #### Tablet Viewport
-![Tablet Viewport]()
+![Tablet Viewport](https://github.com/Ahmed-Araby/four-card-feature-section/blob/main/documentation/images/tablet_786-viewport.png)
 
 #### Desktop Viewport
-![Desktop Viewport]()
+![Desktop Viewport](https://github.com/Ahmed-Araby/four-card-feature-section/blob/main/documentation/images/desktop_1440-viewport%20.png)
 
 ### Links
 - Solution URL: [https://github.com/Ahmed-Araby/four-card-feature-section](https://github.com/Ahmed-Araby/four-card-feature-section)
